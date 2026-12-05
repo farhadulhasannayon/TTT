@@ -9,3 +9,4 @@ Open `index.html` in your browser.
 - `index.html` – page structure
 - `style.css` – styling
 - `script.js` – game logic
+Made by claude
