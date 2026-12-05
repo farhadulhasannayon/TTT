@@ -19,6 +19,7 @@ function start() {
     c.textContent = "";
     c.disabled = false;
     c.classList.remove("win");
+    c.style.color = "";
   });
 }
 
@@ -28,6 +29,7 @@ function handleClick(e) {
 
   board[i] = current;
   e.target.textContent = current;
+  e.target.style.color = current === "X" ? "#ef4444" : "#2563eb";
 
   const line = WINS.find(l => l.every(idx => board[idx] === current));
   if (line) {
